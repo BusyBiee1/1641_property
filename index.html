@@ -67,6 +67,21 @@
         <div class="description">
             <p>This property is located in a gated community in the highly sought-after Energy Corridor area. The layout includes two spacious living area, a spacious kitchen, Breakfast bar, large walk-in closets in every bedroom, the master bedroom features a private bath and a very large walk-in closet, a spcious patio with a deck. With easy access to shopping, dining, parks, and major highways Sam Houston Tollway and I-10, The gated community also provides amenities such as a pool, tennis courts and secure parking.</p>
         </div>
+
+<div class="contact-section" style="text-align:center; margin-top:30px; border-top: 1px solid #eee; padding-top: 20px;">
+    <p style="font-weight: bold; color: #2c3e50;">Interested in a tour? Contact the owner:</p>
+    
+    <!-- Email Button (ID is used by the anti-spam script) -->
+    <a id="emailButton" href="#" class="btn" style="background:#3498db; color:white; padding:12px 25px; text-decoration:none; border-radius:5px; margin:10px; display:inline-block; font-weight: bold; transition: 0.3s;">
+        📧 Email Me
+    </a>
+
+    <!-- Text Message Button (Directly links to your Google Voice number) -->
+    <a href="sms:+17133644682?body=Hi! I saw your rental at 1641 W Sam Houston and would like more info." class="btn" style="background:#27ae60; color:white; padding:12px 25px; text-decoration:none; border-radius:5px; margin:10px; display:inline-block; font-weight: bold; transition: 0.3s;">
+        💬 Text Me
+    </a>
+</div>
+
     </div>
 
     <div class="carousel-wrapper">
@@ -152,5 +167,23 @@
 
         window.onclick = (event) => { if (event.target == modal) closeModal(); }
     </script>
+
+<script>
+    (function() {
+        // Your email ssires11@gmail.com encoded in Base64
+        var obfuscated = "c3NpcmVzMTFAZ21haWwuY29t"; 
+        var emailBtn = document.getElementById("emailButton");
+
+        function revealEmail() {
+            var decoded = atob(obfuscated); // Decodes to your actual email
+            emailBtn.href = "mailto:" + decoded + "?subject=Rental Inquiry: 1641 W Sam Houston";
+        }
+
+        // Decodes on hover (desktop) or touch (mobile)
+        emailBtn.addEventListener("mouseover", revealEmail);
+        emailBtn.addEventListener("touchstart", revealEmail);
+    })();
+</script>
+
 </body>
 </html>
